@@ -1,6 +1,7 @@
-*.class
-*.jar
+out/
 target/
-.idea/
-.vscode/
-data/
+*.class
+*.db
+*.log
+.venv/
+__pycache__/
